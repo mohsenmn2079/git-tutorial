@@ -5,4 +5,8 @@ public class utils {
     public utils(String tools) {
         this.tools = tools;
     }
+
+    public String getTools() {
+        return tools;
+    }
 }
